@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 const ToDo = require('./model');
 const app = express();
 app.use(express.json());
-mongoose.connect('mongodb+srv://nandinisirigiri140_db_user:NUfbGOxEI90DexrN@cluster0.3m7ja41.mongodb.net/').then(()=> console.log('connected to db..')).catch(err=> console.log(err))
+mongoose.connect('mongodb+srv://nandinisirigiri140_db_user:@cluster0.3m7ja41.mongodb.net/').then(()=> console.log('connected to db..')).catch(err=> console.log(err))
 
 app.post('/add_user',async (req,res) => {
     const {title} = req.body;
